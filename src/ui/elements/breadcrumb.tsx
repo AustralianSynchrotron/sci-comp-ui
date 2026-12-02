@@ -9,7 +9,7 @@ function Breadcrumb({ className, ...props }: React.ComponentProps<"nav">) {
     <nav
       aria-label="Breadcrumbs Menu"
       data-slot="breadcrumb"
-      className={cn("type-meta font-normal", className)}
+      className={cn("type-meta font-light", className)}
       {...props}
     />
   );
