@@ -54,7 +54,6 @@ function BreadcrumbLink({
       {...props}
     />
   );
-  role = "navigation";
 }
 
 function BreadcrumbPage({ className, ...props }: React.ComponentProps<"span">) {
