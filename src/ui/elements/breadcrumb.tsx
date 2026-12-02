@@ -7,7 +7,7 @@ import { cn } from "../../lib/utils";
 function Breadcrumb({ className, ...props }: React.ComponentProps<"nav">) {
   return (
     <nav
-      aria-label="breadcrumb"
+      aria-label="Breadcrumbs Menu"
       data-slot="breadcrumb"
       className={cn("type-meta font-normal", className)}
       {...props}
@@ -54,6 +54,7 @@ function BreadcrumbLink({
       {...props}
     />
   );
+  role = "navigation";
 }
 
 function BreadcrumbPage({ className, ...props }: React.ComponentProps<"span">) {

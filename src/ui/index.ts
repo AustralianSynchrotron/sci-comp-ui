@@ -7,6 +7,9 @@ export {
   BreadcrumbList,
   BreadcrumbItem,
   BreadcrumbLink,
+  BreadcrumbPage,
+  BreadcrumbSeparator,
+  BreadcrumbEllipsis,
 } from "./elements/breadcrumb";
 export { Button, buttonVariants } from "./elements/button";
 export { Calendar } from "./components/calendar";
