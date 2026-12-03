@@ -62,7 +62,11 @@ Keep an eye on that ticket, and we can hopefully replace the following 4 lines w
 @layer theme, base, components, utilities;
 @import "tailwindcss/theme.css" layer(theme);
 @import "tailwindcss/preflight.css" layer(base);
+/* TODO: There's a weird issue where having/not having layer(utilities) is breaking utility classes in these 2 types of themes */
+/* For existing XAS/MX themes */
 @import "tailwindcss/utilities.css" layer(utilities);
+/* For existing SAXS/ADS themes */
+@import "tailwindcss/utilities.css";
 
 /* Custom Font Faces Here */
 /* @import '@path/to/your/custom-font-file.css; */
