@@ -62,7 +62,7 @@ Keep an eye on that ticket, and we can hopefully replace the following 4 lines w
 @layer theme, base, components, utilities;
 @import "tailwindcss/theme.css" layer(theme);
 @import "tailwindcss/preflight.css" layer(base);
-@import "tailwindcss/utilities.css";
+@import "tailwindcss/utilities.css" layer(utilities);
 
 /* Custom Font Faces Here */
 /* @import '@path/to/your/custom-font-file.css; */
