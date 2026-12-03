@@ -163,7 +163,8 @@
   @apply bg-size-[300%_1px] bg-position-[100%];
 }
 
-.iconOnly {
+.iconOnly,
+.iconOnly:not(.link) {
   @apply bg-transparent p-0 shadow-none;
 
   &:enabled:global(.isActive),
