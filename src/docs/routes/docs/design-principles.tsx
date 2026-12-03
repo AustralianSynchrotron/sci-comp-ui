@@ -44,7 +44,7 @@ function DesignPrinciplesPage() {
                 <p>
                   The ANSTO brand playbook doesn't currently provide much
                   support for web, so when we make decisions to add new theme
-                  variables, these should try to compliment atop the official
+                  variables, these should try to complement atop the official
                   ANSTO brand playbook when possible.
                 </p>
                 <p>
@@ -54,7 +54,7 @@ function DesignPrinciplesPage() {
                 </p>
 
                 <h3 className="heading-4 text-gradient-medium">
-                  Sychrotron Theme Keywords
+                  Synchrotron Theme Keywords
                 </h3>
                 <p>
                   Sometimes it can still be hard to maintain consistency,
@@ -89,7 +89,7 @@ function DesignPrinciplesPage() {
                 <p>
                   Having consistency in visual design not only helps users more
                   instantly recognise they are looking at an Australian
-                  Synchrotron interface, it's also helps our users and staff
+                  Synchrotron interface, it also helps our users and staff
                   (might need to look at our interfaces for long periods of
                   time):
                 </p>
@@ -99,14 +99,14 @@ function DesignPrinciplesPage() {
                     likely to be new users, consistent patterns significantly
                     help to decrease the learning curve and time figuring out
                     how to operate interfaces, and help users spend more of
-                    their valuable alloted beam time on their experiment
+                    their valuable allotted beam time on their experiment
                   </li>
                   <li>
                     <b>Visual fatigue</b> Users and staff are likely to be
                     looking at our interfaces for hours, amongst a sea of bright
                     monitors, with multiple browser windows open, including
                     other necessary applications/GUIs. Assess whether the
-                    component will exaserpate eye strain (i.e. via too low
+                    component will exacerbate eye strain (i.e. via too low
                     contrast or too high contrast, constant movement).
                   </li>
                   <li>
@@ -118,7 +118,7 @@ function DesignPrinciplesPage() {
                     that is immediately urgent.
                   </li>
                   <li>
-                    <b>Mental/physical fatigue</b> Similar to descision fatigue,
+                    <b>Mental/physical fatigue</b> Similar to decision fatigue,
                     only this is post/mid-fatigue, where human errors are more
                     likely to occur. Help reduce mental load by making labels
                     and group related controls (and their error messages)
@@ -143,7 +143,7 @@ function DesignPrinciplesPage() {
               <CardDescription>
                 Ensure components are production quality. This means in addition
                 to working without uncaught errors, they should be accessible,
-                and adher to latest best web standards, such as W3C Web Content
+                and adhere to latest best web standards, such as W3C Web Content
                 Accessibility Guidelines. (If a component is not ready or has
                 not been checked to follow these yet, they can still be placed
                 and exported under our "Experimental" components section.)
