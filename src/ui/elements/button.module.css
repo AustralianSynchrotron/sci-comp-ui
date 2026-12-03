@@ -1,6 +1,6 @@
 @reference "../../styles/globals.css";
 
-.root:not(.link) {
+.root {
   @apply relative inline-flex h-auto w-auto shrink-0 justify-center align-middle;
   @apply font-sans leading-none font-normal tracking-normal uppercase;
   @apply shadow-(--shadow-button) transition-[color,background,background-color,box-shadow] duration-(--duration-default) ease-in-out;
@@ -73,7 +73,7 @@
   }
 }
 
-.root:not(.iconOnly):not(.link):disabled {
+.root:not(.iconOnly):disabled {
   @apply cursor-default text-disabled-medium;
   background: color-mix(in oklch, var(--color-grey) 10%, #fff);
 
@@ -164,7 +164,7 @@
 }
 
 .iconOnly,
-.iconOnly:not(.link) {
+.iconOnly {
   @apply bg-transparent p-0 shadow-none;
 
   &:enabled:global(.isActive),

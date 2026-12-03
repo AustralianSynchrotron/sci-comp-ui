@@ -7,7 +7,7 @@ import { cn } from "../../lib/utils";
 
 import styles from "./button.module.css";
 
-const buttonVariants = cva(styles.root, {
+const buttonVariants = cva("", {
   variants: {
     variant: {
       default: styles.colorDefault,
@@ -83,6 +83,7 @@ const Button = React.forwardRef<
             iconPosition,
             className,
           }),
+          variant !== "link" ? styles.root : "",
           icon != null && children == null && iconOnly ? styles.iconOnly : "",
           isActive ? "isActive" : "",
           readOnly ? styles.readOnly : ""
