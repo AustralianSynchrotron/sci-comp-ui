@@ -8,7 +8,7 @@
     "declarationDir": "dist",
     "allowImportingTsExtensions": false,
     "verbatimModuleSyntax": false,
-    "moduleResolution": "node"
+    "moduleResolution": "bundler"
   },
   "include": ["src/**/*"],
   "exclude": ["src/**/*.stories.*", "src/**/*.test.*"]
