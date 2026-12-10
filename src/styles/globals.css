@@ -37,10 +37,11 @@ Keep an eye on that ticket, and we can hopefully remove lines 14~19, and just re
 @import "./inputs.css";
 @import "./mixins.css";
 
+/* Custom Variants (dark mode via .dark class) */
+@import "./variants.css";
+
 @source "./src/**/*.{js,ts,jsx,tsx}";
 @source "./index.html";
-
-@custom-variant dark (&:is(.dark *));
 
 @layer base {
   /* Font Kern */
@@ -50,7 +51,8 @@ Keep an eye on that ticket, and we can hopefully remove lines 14~19, and just re
     -moz-osx-font-smoothing: grayscale;
     -webkit-font-feature-settings: "kern", "mgrk";
     -webkit-font-smoothing: antialiased;
-    color-scheme: light dark;
+    /* Native UI (scrollbars, form controls, autofill) follows the `.dark` class below, not the OS */
+    color-scheme: light;
     font-feature-settings: "kern", "mgrk";
     text-rendering: optimizeLegibility;
   }
@@ -65,6 +67,7 @@ Keep an eye on that ticket, and we can hopefully remove lines 14~19, and just re
     &.dark {
       background-color: color-mix(in oklch, #fff 3%, var(--color-black));
       color: var(--color-background);
+      color-scheme: dark;
 
       ::selection {
         background-color: var(--color-white);
