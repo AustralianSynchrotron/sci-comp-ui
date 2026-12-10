@@ -37,10 +37,11 @@ Keep an eye on that ticket, and we can hopefully remove lines 14~19, and just re
 @import "./inputs.css";
 @import "./mixins.css";
 
+/* Custom Variants (dark mode via .dark class) */
+@import "./variants.css";
+
 @source "./src/**/*.{js,ts,jsx,tsx}";
 @source "./index.html";
-
-@custom-variant dark (&:is(.dark *));
 
 @layer base {
   /* Font Kern */

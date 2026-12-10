@@ -89,6 +89,9 @@ Keep an eye on that ticket, and we can hopefully replace the following 4 lines w
 @import "@australiansynchrotron/sci-comp-ui/theme/inputs.css";
 @import "@australiansynchrotron/sci-comp-ui/theme/mixins.css";
 
+/* Makes `dark:` follow the `.dark` class, not the OS colour scheme. */
+@import "@australiansynchrotron/sci-comp-ui/theme/variants.css";
+
 /* Custom Utilities Here */
 /* @import '@path/to/your/utilities.css'; */
 

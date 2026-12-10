@@ -1,0 +1,9 @@
+/*
+  Turns `dark:` classes on when any element above them (e.g. <html>) has the `.dark` class,
+  instead of following the OS colour scheme.
+
+  Why this is its own file: Tailwind reads this line during the build and then drops it,
+  so it isn't in the compiled stylesheet. Apps that run their own Tailwind build must
+  import this file to get the same behaviour.
+*/
+@custom-variant dark (&:is(.dark *));
