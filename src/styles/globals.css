@@ -65,8 +65,7 @@ Keep an eye on that ticket, and we can hopefully remove lines 14~19, and just re
     font-family: var(--font-fira-sans);
 
     &.dark {
-      background-color: color-mix(in oklch, #fff 3%, var(--color-black));
-      color: var(--color-background);
+      color: var(--foreground);
       color-scheme: dark;
 
       ::selection {
