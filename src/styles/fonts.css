@@ -4,7 +4,7 @@
   font-weight: 900;
   src:
     local("Fira Sans"),
-    url("../fonts/Fira_Sans/FiraSans-Black.ttf") format("truetype");
+    url("../fonts/Fira_Sans/FiraSans-Black.woff2") format("woff2");
   font-family: "Fira Sans";
 }
 
@@ -12,7 +12,7 @@
   font-weight: 800;
   src:
     local("Fira Sans"),
-    url("../fonts/Fira_Sans/FiraSans-ExtraBold.ttf") format("truetype");
+    url("../fonts/Fira_Sans/FiraSans-ExtraBold.woff2") format("woff2");
   font-family: "Fira Sans";
 }
 
@@ -20,7 +20,7 @@
   font-weight: 700;
   src:
     local("Fira Sans"),
-    url("../fonts/Fira_Sans/FiraSans-Bold.ttf") format("truetype");
+    url("../fonts/Fira_Sans/FiraSans-Bold.woff2") format("woff2");
   font-family: "Fira Sans";
 }
 
@@ -28,7 +28,7 @@
   font-weight: 600;
   src:
     local("Fira Sans"),
-    url("../fonts/Fira_Sans/FiraSans-SemiBold.ttf") format("truetype");
+    url("../fonts/Fira_Sans/FiraSans-SemiBold.woff2") format("woff2");
   font-family: "Fira Sans";
 }
 
@@ -36,7 +36,7 @@
   font-weight: 500;
   src:
     local("Fira Sans"),
-    url("../fonts/Fira_Sans/FiraSans-Medium.ttf") format("truetype");
+    url("../fonts/Fira_Sans/FiraSans-Medium.woff2") format("woff2");
   font-family: "Fira Sans";
 }
 
@@ -44,7 +44,7 @@
   font-weight: 400;
   src:
     local("Fira Sans"),
-    url("../fonts/Fira_Sans/FiraSans-Regular.ttf") format("truetype");
+    url("../fonts/Fira_Sans/FiraSans-Regular.woff2") format("woff2");
   font-family: "Fira Sans";
 }
 
@@ -52,7 +52,7 @@
   font-weight: 300;
   src:
     local("Fira Sans"),
-    url("../fonts/Fira_Sans/FiraSans-Light.ttf") format("truetype");
+    url("../fonts/Fira_Sans/FiraSans-Light.woff2") format("woff2");
   font-family: "Fira Sans";
 }
 
@@ -60,7 +60,7 @@
   font-weight: 200;
   src:
     local("Fira Sans"),
-    url("../fonts/Fira_Sans/FiraSans-ExtraLight.ttf") format("truetype");
+    url("../fonts/Fira_Sans/FiraSans-ExtraLight.woff2") format("woff2");
   font-family: "Fira Sans";
 }
 
@@ -68,7 +68,7 @@
   font-weight: 100;
   src:
     local("Fira Sans"),
-    url("../fonts/Fira_Sans/FiraSans-Thin.ttf") format("truetype");
+    url("../fonts/Fira_Sans/FiraSans-Thin.woff2") format("woff2");
   font-family: "Fira Sans";
 }
 
@@ -79,7 +79,7 @@
   font-weight: 900;
   src:
     local("Fira Sans"),
-    url("../fonts/Fira_Sans/FiraSans-BlackItalic.ttf") format("truetype");
+    url("../fonts/Fira_Sans/FiraSans-BlackItalic.woff2") format("woff2");
   font-family: "Fira Sans";
 }
 
@@ -88,7 +88,7 @@
   font-weight: 800;
   src:
     local("Fira Sans"),
-    url("../fonts/Fira_Sans/FiraSans-ExtraBoldItalic.ttf") format("truetype");
+    url("../fonts/Fira_Sans/FiraSans-ExtraBoldItalic.woff2") format("woff2");
   font-family: "Fira Sans";
 }
 
@@ -97,7 +97,7 @@
   font-weight: 700;
   src:
     local("Fira Sans"),
-    url("../fonts/Fira_Sans/FiraSans-BoldItalic.ttf") format("truetype");
+    url("../fonts/Fira_Sans/FiraSans-BoldItalic.woff2") format("woff2");
   font-family: "Fira Sans";
 }
 
@@ -106,7 +106,7 @@
   font-weight: 600;
   src:
     local("Fira Sans"),
-    url("../fonts/Fira_Sans/FiraSans-SemiBoldItalic.ttf") format("truetype");
+    url("../fonts/Fira_Sans/FiraSans-SemiBoldItalic.woff2") format("woff2");
   font-family: "Fira Sans";
 }
 
@@ -115,7 +115,7 @@
   font-weight: 500;
   src:
     local("Fira Sans"),
-    url("../fonts/Fira_Sans/FiraSans-MediumItalic.ttf") format("truetype");
+    url("../fonts/Fira_Sans/FiraSans-MediumItalic.woff2") format("woff2");
   font-family: "Fira Sans";
 }
 
@@ -124,7 +124,7 @@
   font-weight: 400;
   src:
     local("Fira Sans"),
-    url("../fonts/Fira_Sans/FiraSans-Italic.ttf") format("truetype");
+    url("../fonts/Fira_Sans/FiraSans-Italic.woff2") format("woff2");
   font-family: "Fira Sans";
 }
 
@@ -133,7 +133,7 @@
   font-weight: 300;
   src:
     local("Fira Sans"),
-    url("../fonts/Fira_Sans/FiraSans-LightItalic.ttf") format("truetype");
+    url("../fonts/Fira_Sans/FiraSans-LightItalic.woff2") format("woff2");
   font-family: "Fira Sans";
 }
 
@@ -142,7 +142,7 @@
   font-weight: 200;
   src:
     local("Fira Sans"),
-    url("../fonts/Fira_Sans/FiraSans-ExtraLightItalic.ttf") format("truetype");
+    url("../fonts/Fira_Sans/FiraSans-ExtraLightItalic.woff2") format("woff2");
   font-family: "Fira Sans";
 }
 
@@ -151,7 +151,7 @@
   font-weight: 100;
   src:
     local("Fira Sans"),
-    url("../fonts/Fira_Sans/FiraSans-ThinItalic.ttf") format("truetype");
+    url("../fonts/Fira_Sans/FiraSans-ThinItalic.woff2") format("woff2");
   font-family: "Fira Sans";
 }
 
@@ -161,7 +161,7 @@
   font-weight: 900;
   src:
     local("Poppins"),
-    url("../fonts/Poppins/Poppins-Black.ttf") format("truetype");
+    url("../fonts/Poppins/Poppins-Black.woff2") format("woff2");
   font-family: "Poppins";
 }
 
@@ -169,7 +169,7 @@
   font-weight: 800;
   src:
     local("Poppins"),
-    url("../fonts/Poppins/Poppins-ExtraBold.ttf") format("truetype");
+    url("../fonts/Poppins/Poppins-ExtraBold.woff2") format("woff2");
   font-family: "Poppins";
 }
 
@@ -177,7 +177,7 @@
   font-weight: 700;
   src:
     local("Poppins"),
-    url("../fonts/Poppins/Poppins-Bold.ttf") format("truetype");
+    url("../fonts/Poppins/Poppins-Bold.woff2") format("woff2");
   font-family: "Poppins";
 }
 
@@ -185,7 +185,7 @@
   font-weight: 600;
   src:
     local("Poppins"),
-    url("../fonts/Poppins/Poppins-SemiBold.ttf") format("truetype");
+    url("../fonts/Poppins/Poppins-SemiBold.woff2") format("woff2");
   font-family: "Poppins";
 }
 
@@ -193,7 +193,7 @@
   font-weight: 500;
   src:
     local("Poppins"),
-    url("../fonts/Poppins/Poppins-Medium.ttf") format("truetype");
+    url("../fonts/Poppins/Poppins-Medium.woff2") format("woff2");
   font-family: "Poppins";
 }
 
@@ -201,7 +201,7 @@
   font-weight: 400;
   src:
     local("Poppins"),
-    url("../fonts/Poppins/Poppins-Regular.ttf") format("truetype");
+    url("../fonts/Poppins/Poppins-Regular.woff2") format("woff2");
   font-family: "Poppins";
 }
 
@@ -209,7 +209,7 @@
   font-weight: 300;
   src:
     local("Poppins"),
-    url("../fonts/Poppins/Poppins-Light.ttf") format("truetype");
+    url("../fonts/Poppins/Poppins-Light.woff2") format("woff2");
   font-family: "Poppins";
 }
 
@@ -217,7 +217,7 @@
   font-weight: 200;
   src:
     local("Poppins"),
-    url("../fonts/Poppins/Poppins-ExtraLight.ttf") format("truetype");
+    url("../fonts/Poppins/Poppins-ExtraLight.woff2") format("woff2");
   font-family: "Poppins";
 }
 
@@ -225,7 +225,7 @@
   font-weight: 100;
   src:
     local("Poppins"),
-    url("../fonts/Poppins/Poppins-Thin.ttf") format("truetype");
+    url("../fonts/Poppins/Poppins-Thin.woff2") format("woff2");
   font-family: "Poppins";
 }
 
@@ -236,7 +236,7 @@
   font-weight: 900;
   src:
     local("Poppins"),
-    url("../fonts/Poppins/Poppins-BlackItalic.ttf") format("truetype");
+    url("../fonts/Poppins/Poppins-BlackItalic.woff2") format("woff2");
   font-family: "Poppins";
 }
 
@@ -245,7 +245,7 @@
   font-weight: 800;
   src:
     local("Poppins"),
-    url("../fonts/Poppins/Poppins-ExtraBoldItalic.ttf") format("truetype");
+    url("../fonts/Poppins/Poppins-ExtraBoldItalic.woff2") format("woff2");
   font-family: "Poppins";
 }
 
@@ -254,7 +254,7 @@
   font-weight: 700;
   src:
     local("Poppins"),
-    url("../fonts/Poppins/Poppins-BoldItalic.ttf") format("truetype");
+    url("../fonts/Poppins/Poppins-BoldItalic.woff2") format("woff2");
   font-family: "Poppins";
 }
 
@@ -263,7 +263,7 @@
   font-weight: 600;
   src:
     local("Poppins"),
-    url("../fonts/Poppins/Poppins-SemiBoldItalic.ttf") format("truetype");
+    url("../fonts/Poppins/Poppins-SemiBoldItalic.woff2") format("woff2");
   font-family: "Poppins";
 }
 
@@ -272,7 +272,7 @@
   font-weight: 500;
   src:
     local("Poppins"),
-    url("../fonts/Poppins/Poppins-MediumItalic.ttf") format("truetype");
+    url("../fonts/Poppins/Poppins-MediumItalic.woff2") format("woff2");
   font-family: "Poppins";
 }
 
@@ -281,7 +281,7 @@
   font-weight: 400;
   src:
     local("Poppins"),
-    url("../fonts/Poppins/Poppins-Italic.ttf") format("truetype");
+    url("../fonts/Poppins/Poppins-Italic.woff2") format("woff2");
   font-family: "Poppins";
 }
 
@@ -290,7 +290,7 @@
   font-weight: 300;
   src:
     local("Poppins"),
-    url("../fonts/Poppins/Poppins-LightItalic.ttf") format("truetype");
+    url("../fonts/Poppins/Poppins-LightItalic.woff2") format("woff2");
   font-family: "Poppins";
 }
 
@@ -299,7 +299,7 @@
   font-weight: 200;
   src:
     local("Poppins"),
-    url("../fonts/Poppins/Poppins-ExtraLightItalic.ttf") format("truetype");
+    url("../fonts/Poppins/Poppins-ExtraLightItalic.woff2") format("woff2");
   font-family: "Poppins";
 }
 
@@ -308,6 +308,6 @@
   font-weight: 100;
   src:
     local("Poppins"),
-    url("../fonts/Poppins/Poppins-ThinItalic.ttf") format("truetype");
+    url("../fonts/Poppins/Poppins-ThinItalic.woff2") format("woff2");
   font-family: "Poppins";
 }

@@ -58,6 +58,11 @@ export default defineConfig(({ command, mode }) => {
             dest: "theme",
             rename: { stripBase: true },
           },
+          {
+            src: "src/fonts/**/*.{woff2,txt}",
+            dest: "fonts",
+            rename: { stripBase: 2 },
+          },
         ],
       })
     );
