@@ -118,8 +118,6 @@ If you want to overwrite certain theme variables (not just extending), you can r
 
 ## Development
 
-Requires Node 24 (pinned in `.nvmrc`, so run `nvm use`). Older Node bundles npm 10, which ignores `.npmrc`'s `min-release-age`.
-
 To run the component demo/docs page (spins up page at `main.tsx`), install the dev dependencies, and run dev:
 
 ```bash
