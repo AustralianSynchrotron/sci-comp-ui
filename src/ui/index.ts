@@ -58,6 +58,12 @@ export {
   type CameraMousePosition,
 } from "./experimental/camera-control/camera-control";
 export {
+  ImageContext,
+  type ImageSource,
+  type PlotDataset,
+  type VideoFrame,
+} from "./experimental/camera-control/image-context";
+export {
   VideoProvider,
   type VideoProviderProps,
 } from "./experimental/camera-control/video-provider";
